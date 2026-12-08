@@ -1,4 +1,3 @@
-golang-version=1.25
+golang-version=1.26
 image-repository=quay.io/observatorium/thanos-receive-controller
-
 
